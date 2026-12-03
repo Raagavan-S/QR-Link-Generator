@@ -1,0 +1,281 @@
+.social-generator {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 30px 20px;
+  font-family: Arial, sans-serif;
+  color: #222;
+}
+
+.social-generator-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.social-generator-header h1 {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.social-generator-header p {
+  color: #777;
+  font-size: 15px;
+}
+
+.social-generator-layout {
+  display: grid;
+  grid-template-columns: 1fr 380px;
+  gap: 25px;
+  align-items: start;
+}
+
+.social-form-card,
+.social-qr-card {
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 18px;
+  padding: 25px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.04);
+}
+
+.social-form-card h2,
+.social-qr-card h2 {
+  font-size: 20px;
+  margin-top: 0;
+  margin-bottom: 20px;
+}
+
+.form-group {
+  margin-bottom: 18px;
+}
+
+.form-group label {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.form-group input,
+.form-group textarea,
+.form-group select {
+  width: 100%;
+  padding: 12px;
+  box-sizing: border-box;
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  outline: none;
+  font-size: 14px;
+  background: #fff;
+}
+
+.form-group input:focus,
+.form-group textarea:focus,
+.form-group select:focus {
+  border-color: #6366f1;
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.1);
+}
+
+.form-group textarea {
+  resize: vertical;
+}
+
+.social-links-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 25px 0 15px;
+}
+
+.social-links-heading h2 {
+  margin: 0;
+}
+
+.social-links-heading span {
+  color: #777;
+  font-size: 13px;
+}
+
+.social-input-card {
+  background: #f9fafb;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 15px;
+}
+
+.social-input-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.remove-link-button {
+  border: none;
+  background: transparent;
+  color: #dc2626;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.add-link-button {
+  width: 100%;
+  padding: 13px;
+  border: 1px dashed #6366f1;
+  border-radius: 10px;
+  background: #f5f3ff;
+  color: #6366f1;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.add-link-button:hover {
+  background: #ede9fe;
+}
+
+.customization-heading {
+  margin-top: 28px !important;
+}
+
+.color-settings {
+  display: flex;
+  gap: 20px;
+}
+
+.color-setting {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex: 1;
+}
+
+.color-setting label {
+  font-size: 14px;
+}
+
+.color-setting input[type="color"] {
+  width: 45px;
+  height: 40px;
+  border: 1px solid #ddd;
+  background: white;
+  border-radius: 8px;
+  padding: 3px;
+  cursor: pointer;
+}
+
+.social-form-error {
+  margin-top: 18px;
+  padding: 12px;
+  border-radius: 10px;
+  color: #b91c1c;
+  background: #fef2f2;
+  font-size: 14px;
+}
+
+.social-qr-card {
+  text-align: center;
+  position: sticky;
+  top: 20px;
+}
+
+.social-qr-preview {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 270px;
+  padding: 20px;
+  border-radius: 12px;
+  background: #f9fafb;
+  overflow: hidden;
+}
+
+.social-qr-preview svg {
+  max-width: 100%;
+  height: auto;
+}
+
+.qr-placeholder {
+  color: #aaa;
+}
+
+.qr-placeholder span {
+  font-size: 90px;
+}
+
+.qr-placeholder p {
+  font-size: 14px;
+}
+
+.qr-preview-hint {
+  color: #777;
+  font-size: 13px;
+  line-height: 1.5;
+  margin: 20px 0;
+}
+
+.download-qr-button,
+.copy-url-button {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.download-qr-button {
+  background: #6366f1;
+  color: white;
+}
+
+.download-qr-button:hover {
+  background: #4f46e5;
+}
+
+.download-qr-button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.copy-url-button {
+  margin-top: 12px;
+  background: #f3f4f6;
+  color: #333;
+}
+
+.copy-url-button:hover {
+  background: #e5e7eb;
+}
+
+@media (max-width: 850px) {
+  .social-generator-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .social-qr-card {
+    position: static;
+  }
+}
+
+@media (max-width: 480px) {
+  .social-generator {
+    padding: 20px 12px;
+  }
+
+  .social-generator-header h1 {
+    font-size: 26px;
+  }
+
+  .social-form-card,
+  .social-qr-card {
+    padding: 18px;
+  }
+
+  .color-settings {
+    flex-direction: column;
+    gap: 12px;
+  }
+}

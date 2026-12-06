@@ -85,10 +85,10 @@ export default function SocialQRgenerator() {
 
   // Add another social link
   function addLink() {
-    if (socialLinks.length >= 5) {
-      setError("You can add a maximum of 5 links.");
-      return;
-    }
+    // if (socialLinks.length >= 5) {
+    //   setError("You can add a maximum of 5 links.");
+    //   return;
+    // }
 
     setSocialLinks((previous) => [
       ...previous,
@@ -175,7 +175,12 @@ export default function SocialQRgenerator() {
         return "";
     }
 
+    // const encoded = encodeProfile(result.profile);
+     const json = JSON.stringify(result.profile);
     const encoded = encodeProfile(result.profile);
+
+    console.log("Original JSON length:", json.length);
+    console.log("Compressed length:", encoded.length);
 
     return `${window.location.origin}/social#${encoded}`;
   }
@@ -384,7 +389,7 @@ export default function SocialQRgenerator() {
             </div>
           ))}
 
-          {socialLinks.length < 5 && (
+          {(
             <button
               type="button"
               className="add-link-button"

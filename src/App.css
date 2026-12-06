@@ -7,20 +7,20 @@
   background: #f5f7fb;
 }
 
+.app-navigation a {
+        display: inline-flex;
+        font-size: 16px;
+        padding: 7px 15px;
+        margin: 10px;
+  }
+  
+  .nav-app{
+      align-content: center;
+  }
+
 /* ==============================
    HEADER
 ================================ */
-
-.header {
-  height: 72px;
-  padding: 0 7%;
-  background: #ffffff;
-  border-bottom: 1px solid #e8edf3;
-
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-}
 
 .brand {
   display: flex;
@@ -69,9 +69,7 @@
 
 .hero h1 {
   margin-top: 14px;
-
-  font-size: clamp(30px, 5vw, 46px);
-  font-weight: 800;
+  font-size: 32px;
   letter-spacing: -1.5px;
 }
 
@@ -207,7 +205,7 @@
   border: none;
   border-radius: 11px;
 
-  background: #0d9488;
+  background: #4f46e5;
   color: white;
 
   font-weight: 700;
@@ -217,7 +215,7 @@
 }
 
 .generate-button:hover {
-  background: #0f766e;
+  background: #2c5fac;
   transform: translateY(-1px);
 }
 
@@ -323,8 +321,8 @@
 .size-value {
   padding: 5px 10px;
 
-  background: #e6f7f4;
-  color: #0d9488;
+  background: #f5f3ff;
+  color: #4f46e5;
 
   border-radius: 7px;
 
@@ -336,7 +334,7 @@
   width: 100%;
   margin-top: 20px;
 
-  accent-color: #0d9488;
+  accent-color: #4f46e5;
   cursor: pointer;
 }
 
@@ -399,8 +397,8 @@
 }
 
 .status.active {
-  background: #dcfce7;
-  color: #15803d;
+  background: #f5f3ff;
+  color: #4f46e5;
 }
 
 /* QR AREA */
@@ -521,7 +519,7 @@
   border: none;
   border-radius: 11px;
 
-  background: #172033;
+  background: #2c5fac;
   color: #ffffff;
 
   font-size: 15px;
@@ -564,6 +562,16 @@
 
   .qr-preview-area {
     min-height: 320px;
+  }
+  .app-navigation a {
+        display: inline-flex;
+        font-size: 16px;
+        padding: 7px 15px;
+        margin: 10px;
+  }
+  
+  .nav-app{
+      align-content: center;
   }
 }
 
@@ -618,6 +626,20 @@
   .qr-wrapper {
     padding: 10px !important;
   }
+
+  .app-navigation {
+    padding: 16px 25px;
+  }
+
+  .app-navigation a {
+        font-size: 16px;
+        padding: 7px 8px;
+        margin: 7px;
+  }
+  
+  .nav-app{
+      align-content: center;
+  }
 }
 
 @media (max-width: 380px) {
@@ -629,4 +651,15 @@
   .preview-panel {
     padding: 16px;
   }
+
+  .app-navigation a {
+        font-size: 16px;
+        padding: 7px 15px;
+        margin: 10px;
+  }
+  
+  .nav-app{
+      align-content: center;
+  }
+  
 }

@@ -6,11 +6,16 @@ import SocialProfilePage from "./pages/SocialProfilePage";
 function Home() {
   return (
     <>
-      <nav className="app-navigation">
-        <Link to="/">URL QR</Link>
-        <Link to="/social-generator">Social QR</Link>
-      </nav>
-
+    <nav className="app-navigation">
+       <div className="brand">
+          <div className="brand-icon">▦</div>
+          <span>Quick-QR/Link</span>
+        </div>
+        <div className="nav-page">
+           <Link to="/">URL QR</Link>
+          <Link to="/social-generator">Social QR</Link>
+        </div>         
+    </nav>       
       <URLgenerator />
     </>
   );
@@ -20,8 +25,14 @@ function SocialGenerator() {
   return (
     <>
       <nav className="app-navigation">
-        <Link to="/">URL QR</Link>
-        <Link to="/social-generator">Social QR</Link>
+         <div className="brand">
+          <div className="brand-icon">▦</div>
+          <span>Quick-QR/Link</span>
+        </div>
+        <div className="nav-page">
+          <Link to="/" >URL QR</Link>
+          <Link to="/social-generator" >Social QR</Link>
+        </div>        
       </nav>
 
       <SocialQRgenerator />

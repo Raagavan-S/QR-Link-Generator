@@ -102,7 +102,7 @@ export default function SocialProfilePage() {
         </div>
 
         <footer className="social-footer">
-          Made with QuickQR
+          Made with Quick-QR/Link
         </footer>
 
       </div>

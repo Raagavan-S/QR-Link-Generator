@@ -122,13 +122,6 @@ function URLgenerator() {
 
   return (
     <div className="app">
-      {/* Header */}
-      <header className="header">
-        <div className="brand">
-          <div className="brand-icon">▦</div>
-          <span>QuickQR</span>
-        </div>
-      </header>
 
       {/* Main Content */}
       <main className="main-container">

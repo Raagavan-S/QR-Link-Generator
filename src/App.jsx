@@ -1,9 +1,14 @@
 import { BrowserRouter, Routes, Route, Link } from "react-router-dom";
+import { useState } from "react";
 import URLgenerator from "./components/URLgenerator";
 import SocialQRgenerator from "./components/SocialQRgenerator";
 import SocialProfilePage from "./pages/SocialProfilePage";
+import Feedbackmodal from "./components/Feedbackmodal";
 
 function Home() {
+   const [showFeedback, setShowFeedback] =
+    useState(false);
+  
   return (
     <>
     <nav className="app-navigation">
@@ -17,12 +22,34 @@ function Home() {
         </div>         
     </nav>       
       <URLgenerator />
+      <footer className="app-footer">
+        <div className="feedback-passage">
+           <h3>We value your feedback!</h3>
+          <p>
+            Help us improve our QR & Link Generator.
+          </p>
+        </div>        
+          <button
+          className = "feedback-button"
+          onClick={() => setShowFeedback(true)}
+          >
+          Click to Feedback
+        </button>    
+      </footer>
+
+      {showFeedback && (
+        <Feedbackmodal
+          onClose={() => setShowFeedback(false)}      
+        />
+      )}  
     </>
   );
 }
 
 function SocialGenerator() {
-  return (
+   const [showFeedback, setShowFeedback] =
+    useState(false);
+  return (    
     <>
       <nav className="app-navigation">
          <div className="brand">
@@ -36,6 +63,26 @@ function SocialGenerator() {
       </nav>
 
       <SocialQRgenerator />
+      <footer className="app-footer">
+        <div className="feedback-passage">
+           <h3>We value your feedback!</h3>
+          <p>
+            Help us improve our QR & Link Generator.
+          </p>
+        </div>        
+          <button
+          className = "feedback-button"
+          onClick={() => setShowFeedback(true)}
+          >
+          Click to Feedback
+        </button>    
+      </footer>
+
+      {showFeedback && (
+        <Feedbackmodal
+          onClose={() => setShowFeedback(false)}      
+        />
+      )}
     </>
   );
 }

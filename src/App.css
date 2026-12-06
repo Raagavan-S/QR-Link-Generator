@@ -541,6 +541,31 @@
 .download-icon {
   font-size: 21px;
 }
+/*
+    Footer
+*/
+
+.app-footer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 100px;
+    padding: 16px 50px;
+    background: #ffffff;
+    border-top: 1px solid #e5e7eb;
+    margin-top: 15px;
+}
+
+.feedback-button{
+    background-color: #4f46e5;
+    border-radius: 14px;
+    border: 2px grey;
+    padding: 16px;
+    font-size: 15px;
+    font-weight: 700;
+    color: white;
+}
+
 
 /* ==============================
    RESPONSIVE
@@ -640,6 +665,9 @@
   .nav-app{
       align-content: center;
   }
+  .feedback-button{
+    max-height: fit-content;
+  }
 }
 
 @media (max-width: 380px) {
@@ -660,6 +688,13 @@
   
   .nav-app{
       align-content: center;
+  }
+  .app-footer{
+    gap: 37px;
+  }
+
+  .feedback-button{
+    max-height: fit-content;
   }
   
 }
